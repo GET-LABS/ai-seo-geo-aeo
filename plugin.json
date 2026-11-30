@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "seo-geo-aeo-auditor",
+  "version": "0.1.0",
+  "description": "Review public pages for search discovery, AI citation readiness, and direct answers. Get evidence and prioritized fixes.",
+  "author": {
+    "name": "GET AI Labs",
+    "url": "https://getailabs.org/"
+  },
+  "homepage": "https://getailabs.org/",
+  "repository": "https://github.com/GET-LABS/ai-seo-geo-aeo",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "aeo", "site-audit"]
+}
