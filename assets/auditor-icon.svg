@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">SEO GEO AEO Auditor</title>
+  <rect width="256" height="256" rx="48" fill="#142A2E"/>
+  <path d="M69 66h70a13 13 0 0 1 13 13v48m-83-14v59a13 13 0 0 0 13 13h48M69 79v14" fill="none" stroke="#E5F5EA" stroke-linecap="round" stroke-width="12"/>
+  <path d="M93 96h34m-34 27h21m-21 27h18" fill="none" stroke="#E5F5EA" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="163" cy="156" r="30" fill="#142A2E" stroke="#83E2A6" stroke-width="12"/>
+  <path d="m185 178 20 20" fill="none" stroke="#83E2A6" stroke-linecap="round" stroke-width="12"/>
+</svg>
